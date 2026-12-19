@@ -1,0 +1,6 @@
+reference,status,orders,settlements,expected_paise,received_paise,delta_paise
+PAY-208,Mismatch,1,1,63000,60000,-3000
+PAY-209,Unsettled,1,0,89500,,-89500
+PAY-210,Duplicate,1,2,39999,79998,39999
+PAY-211,Duplicate,2,1,65000,32500,-32500
+PAY-212,No order,0,1,,90000,90000
